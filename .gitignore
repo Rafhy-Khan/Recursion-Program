@@ -1,0 +1,11 @@
+# Compiled files
+*.exe
+*.out
+*.o
+
+# Build folders
+bin/
+build/
+
+# OS files
+.DS_Store
